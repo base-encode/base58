@@ -37,7 +37,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/mr-tron/base58"
+	"github.com/base-encode/base58"
 )
 
 func main() {
