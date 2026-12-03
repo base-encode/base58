@@ -1,3 +1,3 @@
-module github.com/mr-tron/base58
+module github.com/base-encode/base58
 
 go 1.11
