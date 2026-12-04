@@ -37,7 +37,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/base-encode/base58"
+	"golibs.io/base58"
 )
 
 func main() {
